@@ -1,2 +1,4 @@
 tls/tls.key
 tls/tls.crt
+app_health.log
+system_monitor.log
